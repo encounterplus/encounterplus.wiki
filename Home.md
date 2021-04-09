@@ -1,4 +1,4 @@
-Welcome to the encounterplus wiki!
+Welcome to the encounterplus wiki!  If there are any features for which the documentation needs to be revised or added, please add them to the list here.
 
 # Documentation
 * [Quick Start](https://github.com/encounterplus/encounterplus/wiki/Quick-Start)
