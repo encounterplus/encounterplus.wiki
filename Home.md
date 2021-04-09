@@ -1,7 +1,7 @@
 Welcome to the encounterplus wiki!
 
 # Documentation
-* Quick Start
+* [Quick Start](https://github.com/encounterplus/encounterplus/wiki/Quick-Start)
 * Encounter Management
 * Tutorials
 * Battle Map
