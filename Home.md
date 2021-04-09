@@ -11,4 +11,4 @@ Welcome to the encounterplus wiki!
 * [Tips and Tricks](https://github.com/encounterplus/encounterplus/wiki/Tips-and-Tricks)
 * [Special Thanks](https://help.encounter.plus/special-thanks)
 * [FAQ](https://github.com/encounterplus/encounterplus/wiki/FAQ)
-* [Web Client FAQ] (https://github.com/encounterplus/encounterplus/wiki/Web-Client-FAQ)
+* [Web Client FAQ](https://github.com/encounterplus/encounterplus/wiki/Web-Client-FAQ)
