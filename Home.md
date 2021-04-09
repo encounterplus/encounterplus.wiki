@@ -9,6 +9,6 @@ Welcome to the encounterplus wiki!
 * [Campaigns and Modules](https://github.com/encounterplus/encounterplus/wiki/Campaigns-and-Modules)
 * [Import and Export](https://github.com/encounterplus/encounterplus/wiki/Import-and-Export)
 * Tips & Tricks
-* Special Thanks
+* [Special Thanks](https://help.encounter.plus/special-thanks)
 * FAQ
 * Web Client FAQ
