@@ -9,6 +9,7 @@ A special file extension can be used for automatic import using Files app or Air
 The archive can use .compendium file extension and it must contain compendium.xml definition file in the root. It can contain monsters, players, items, spells folders with images.
 
 * [Compendium](https://help.encounter.plus/elements/compendium.html)
+
 Elements:
 
 * [Monster](https://help.encounter.plus/elements/monster.html)
@@ -21,6 +22,7 @@ The archive can use .campaign or .module file extensions and it must contain cam
 
 * [Campaign](https://help.encounter.plus/elements/campaign.html)
 * [Module](https://help.encounter.plus/elements/module.html)
+
 Elements:
 
 * [Page](https://help.encounter.plus/elements/page.html)
@@ -32,6 +34,7 @@ Elements:
 The archive can use .pack file extensins and it must contain pack.xml file. It can contain multiple folders with various files, which will be copied during import.
 
 * [Pack](https://help.encounter.plus/elements/pack.html)
+
 Elements:
 
 * [Asset](https://help.encounter.plus/elements/asset.html)
