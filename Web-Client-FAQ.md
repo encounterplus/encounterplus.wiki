@@ -8,6 +8,7 @@ The device that is running the game can act as a server for other players to con
 
 1. Part one: you need to **open port 8080** on your router for the IP address E+ is displaying. That needs to be done on your router. Please **refer to your router’s user manual** or https://portforward.com for information on how to change port settings.
 2. Part two: There are **two URLs** that Encounter Plus gives your for remote play. One is for local play and one is for remtoe play. **To play remotely requires the “Public Access” URL.** Tapping on the “Public Access” button will show you the URL and it will look like this: http://client.encounter.plus?remoteHost=[your IP Address Here]:8080. This will be the URL to give to you players to remote into your server.
+
 _**Note**: IPv6 support has been recently added. So if your ISP provides this type of IP address, make sure you havce updated to the latest version of Encounter Plus._
 
 ## I opened the port and got my IP address, but it still says Websocket Disconnected when players try to join.
