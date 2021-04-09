@@ -7,7 +7,7 @@ Welcome to the encounterplus wiki!
 * Battle Map
 * [Line of Sight](https://github.com/encounterplus/encounterplus/wiki/Line-of-Sight)
 * [Campaigns and Modules](https://github.com/encounterplus/encounterplus/wiki/Campaigns-and-Modules)
-* Import & Export
+* [Import and Export](https://github.com/encounterplus/encounterplus/wiki/Import-and-Export)
 * Tips & Tricks
 * Special Thanks
 * FAQ
