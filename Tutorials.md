@@ -1,6 +1,6 @@
 Here are some tutorials. Work in progress.
 
-[Working with Library](https://help.encounter.plus/library)
+[Working with Library](https://github.com/encounterplus/encounterplus/wiki/Library)
 # Official video tutorials
 
 ## Fog of War & Line of sight
