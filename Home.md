@@ -4,7 +4,7 @@ Welcome to the encounterplus wiki!
 * [Quick Start](https://github.com/encounterplus/encounterplus/wiki/Quick-Start)
 * [Encounter Management](https://github.com/encounterplus/encounterplus/wiki/Encounter-Management)
 * [Tutorials](https://github.com/encounterplus/encounterplus/wiki/Tutorials)
-* Battle Map
+* [Battle Map}(https://github.com/encounterplus/encounterplus/wiki/Battle-Map)
 * [Line of Sight](https://github.com/encounterplus/encounterplus/wiki/Line-of-Sight)
 * [Campaigns and Modules](https://github.com/encounterplus/encounterplus/wiki/Campaigns-and-Modules)
 * [Import and Export](https://github.com/encounterplus/encounterplus/wiki/Import-and-Export)
