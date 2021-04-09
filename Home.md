@@ -10,5 +10,5 @@ Welcome to the encounterplus wiki!
 * [Import and Export](https://github.com/encounterplus/encounterplus/wiki/Import-and-Export)
 * [Tips and Tricks](https://github.com/encounterplus/encounterplus/wiki/Tips-and-Tricks)
 * [Special Thanks](https://help.encounter.plus/special-thanks)
-* FAQ
+* [FAQ](https://github.com/encounterplus/encounterplus/wiki/FAQ)
 * Web Client FAQ
