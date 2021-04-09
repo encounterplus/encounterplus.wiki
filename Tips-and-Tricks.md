@@ -1,1 +1,1 @@
-For more information about Campaigns, please see here.
+For more information about Campaigns, please see [here](https://github.com/encounterplus/encounterplus/wiki/Campaigns-and-Modules).
