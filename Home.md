@@ -5,7 +5,7 @@ Welcome to the encounterplus wiki!
 * [Encounter Management](https://github.com/encounterplus/encounterplus/wiki/Encounter-Management)
 * Tutorials
 * Battle Map
-* Line of Sight
+* [Line of Sight](https://github.com/encounterplus/encounterplus/wiki/Line-of-Sight)
 * Campaigns & Modules
 * Import & Export
 * Tips & Tricks
