@@ -3,7 +3,7 @@ Welcome to the encounterplus wiki!
 # Documentation
 * [Quick Start](https://github.com/encounterplus/encounterplus/wiki/Quick-Start)
 * [Encounter Management](https://github.com/encounterplus/encounterplus/wiki/Encounter-Management)
-* Tutorials
+* [Tutorials](https://github.com/encounterplus/encounterplus/wiki/Tutorials)
 * Battle Map
 * [Line of Sight](https://github.com/encounterplus/encounterplus/wiki/Line-of-Sight)
 * Campaigns & Modules
