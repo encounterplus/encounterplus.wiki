@@ -6,15 +6,21 @@ _Encounter+ will support multiple game systems from version v5.0.0 (currently in
 
 You can create new game system using `app settings > current game system > create` action, which will create new _system_ entity in the local database and corresponding system data folder with some configurations and data.
 
-![Screenshot 2023-03-15 at 16 51 40](https://user-images.githubusercontent.com/925257/225365976-61bd0981-88c7-4bea-88f9-68e51c621bc8.png)
+<img width="473" alt="Screenshot 2023-03-15 at 17 15 41" src="https://user-images.githubusercontent.com/925257/225372840-95240042-8b08-4114-8c8a-d9610aece8c4.png">
 
 ## System entity, configuration, and data location
 
 Each game system installed in the E+ app is represented by the _system_ entity stored in the local database. You can see all installed systems in the `app settings > current game system`. Every _system_ entity have a corresponding data folder located in `Documents > Encounter+ > systems > systemID`. This data folder contains multiple configuration files (in JSON format), images, icons, and other assets required for the _system_ to fully operate. 
 
+<img width="730" alt="Screenshot 2023-03-15 at 17 12 37" src="https://user-images.githubusercontent.com/925257/225372116-0365f4fa-7c1a-45fa-a395-2bffbe35806e.png">
+
 ### Configuration files
 
 System configuration files are stored in the system data folder `Documents > Encounter+ > systems > systemID` and must be written in the specific JSON format, depending on the configuration file, and type.
+
+---
+
+#### Main configuration files
 
 `entities.json`
 
@@ -46,7 +52,7 @@ Example configuration:
 
 `types.json`
 
-This configuration file define multiple data types (named key-value pairs) which can be used across the whole game system.
+This configuration file define multiple data types (named key-value pairs) which can be used across the whole game system. Values can localised to multiple languages using a specific string format (see localisation section later in this document)
 
 Example configuration:
 
@@ -65,6 +71,48 @@ Example configuration:
     "scroll": "ItemType.Scroll"
   }
 }
+```
+
+`filters.json`
+
+This configuration file define search filters for each entity.
+
+Example configuration:
+
+```json
+[
+  {
+    "entity": "Spell",
+    "params": [
+      {
+        "attribute": "type",
+        "attributeType": "SpellType",
+        "title": "Spell.Type"
+      },
+      {
+        "attribute": "source",
+        "title": "Spell.Source",
+        "dynamic": true
+      }
+    ],
+    "group": [
+      {
+        "attribute": "type",
+        "title": "Spell.Type"
+      },
+      {
+        "attribute": "name",
+        "title": "Spell.Name"
+      }
+    ],
+    "sort": [
+      {
+        "attribute": "name",
+        "title": "Spell.Name"
+      }
+    ]
+  }
+]
 ```
 
 
