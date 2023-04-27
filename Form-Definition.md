@@ -135,3 +135,10 @@ Defines _Form_ configuration for specific _Entity_ inside game system.
 * `list` - _Experimental_ field for array of custom text entries.
 * `form` - Embedded form field. 
 
+## Mapping form fields to Entity data
+
+// TODO
+
+
+
+
