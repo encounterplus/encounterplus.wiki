@@ -90,6 +90,13 @@ Defines _Form_ configuration for specific _Entity_ inside game system.
 | --- | --- | --- |
 | title | String? | Section title. |
 | type | SectionType? | Available values: `group`, `list`, `picker`. Default: `group` |
+| attribute | String? | _attributeKeyPath_ for `list` type. Must be array of objects. |
+| attributeType | String? | _SystemType_ data mapping for `picker` type. |
+| listItemTitle | String? | Item title for `list` type. Stencil template supported | 
+| listItemDetail | String? | Item detail for `list` type. Stencil template supported | 
+| listItemValue | String? | Item value for `list` type. Stencil template supported | 
+| visibleIf | String? | Stencil template to evaluate _Visible_ condition.  |
+| hiddenIf | String? | Stencil template to evaluate _Hidden_ condition. |
 
 #### SectionType
 * `group` - Standard section with fields groupled together
