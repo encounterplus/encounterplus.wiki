@@ -20,8 +20,8 @@ Defines _Entity_ configuration inside game system.
 | title | String? | Translated entity name. When empty, app will try to find language translation using `label` attribute. |
 | label | String | Slugified entity name. Used when referencing single entity. | 
 | icon | String? | Path to default entity icon. If empty, app will try to load icon as `/icons/{label}.png` |
-| collection | [Collection](#EntityDefintion-Collection) | See _EntityDefintion.Collection_ below.
-| role | Role? | Role value used when creating token on battle map. Available values: `friendly`, `hostile`, `neutral`. Default: `hostile` |
+| collection | Collection | See _EntityDefintion.Collection_ below.
+| role | String? | Role value used when creating token on battle map. Available values: `friendly`, `hostile`, `neutral`. Default: `hostile` |
 | loadable | Bool? | Defines if entity can be loaded into initiative tracker and/or battle map. Default: false
 
 #### EntityDefintion.Collection
@@ -116,6 +116,16 @@ Defines _Form_ configuration for specific _Entity_ inside game system.
 | partial | String? | Name of partial form definition located in the `partials` directory.
 
 ### FormDefinition.Section
+
+| attribute | type | description |
+| --- | --- | --- |
+| title | String? | Section title. |
+| type | SectionType? | Available values: `group`, `list`, `picker`. Default: `group` |
+
+#### SectionType
+* `group` - Standard section with fields groupled together
+* `list` - Dynamic list where each entry represent another form.
+* `picker` - Dynamic picker where each entry represent one value to pick from
 
 
 
