@@ -50,18 +50,6 @@ Example configuration:
 
 ```
 
-#### Entity Defintion
-
-| attribute | type | description |
-| --- | --- | --- |
-| name | String | Internal entity name. |
-| title | String? | Translated entity name. When empty, app will populate it from language translation using `label` attribute as a key |
-| label | String? | Slugified entity name. Used as key when referencing entities |
-| icon | String? | Path to default entity icon. If empty, app will try to load icon as `/icons/{label}.png` |
-| collection | EntityDefinition.Collection |
-| role | Role? | Role value used when creating token on battle map. Available values: `friendly`, `hostile`, `neutral`. Default: `hostile`
-
-
 `types.json`
 
 This configuration file define multiple data types (named key-value pairs) which can be used across the whole game system. Values can localised to multiple languages using a specific string format (see localisation section later in this document)
