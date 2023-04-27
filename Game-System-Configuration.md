@@ -20,7 +20,7 @@ Defines specific Entity inside game system.
 | title | String? | Translated entity name. When empty, app will try to find language translation using `label` attribute. |
 | label | String | Slugified entity name. Used when referencing single entity. | 
 | icon | String? | Path to default entity icon. If empty, app will try to load icon as `/icons/{label}.png` |
-| collection | Collection | 
+| collection | [Collection](#EntityDefintion-Collection) | 
 | role | Role? | Role value used when creating token on battle map. Available values: `friendly`, `hostile`, `neutral`. Default: `hostile` |
 | loadable | Bool? | Defines if entity can be loaded into initiative tracker and/or battle map. Default: false
 
@@ -29,4 +29,5 @@ Defines specific Entity inside game system.
 | attribute | type | description |
 | --- | --- | --- |
 | title | String? | Translated entity collection name. When empty, app will try to find language translation using using `label.many` attribute. |
-| label | String | Slugified entity collection. Used when referencing entity collection, filenames, asset directory | 
+| label | String | Slugified entity collection. Used when referencing entity collection, filenames, asset directory |
+
