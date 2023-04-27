@@ -1,4 +1,4 @@
-## EntityDefintion
+## Entity Defintion
 
 Defines specific Entity inside game system. 
 
@@ -14,17 +14,15 @@ Defines specific Entity inside game system.
  }
 ```
 
-### Attributes
-
 | attribute | type | description |
 | --- | --- | --- |
-| `name` | String | Internal entity name. |
-| `title` | String? | Translated entity name. When empty, app will try to find language translation using `label` attribute. |
-| `label` | String | Slugified entity name. Used when referencing single entity. | 
-| `icon` | String? | Path to default entity icon. If empty, app will try to load icon as `/icons/{label}.png` |
-| `collection` | EntityDefinition.Collection | 
-| `role` | Role? | Role value used when creating token on battle map. Available values: `friendly`, `hostile`, `neutral`. Default: `hostile` |
-| `loadable` | Bool? | Defines if entity can be loaded into initiative tracker and/or battle map. Default: false
+| name | String | Internal entity name. |
+| title | String? | Translated entity name. When empty, app will try to find language translation using `label` attribute. |
+| label | String | Slugified entity name. Used when referencing single entity. | 
+| icon | String? | Path to default entity icon. If empty, app will try to load icon as `/icons/{label}.png` |
+| collection | Collection | 
+| role | Role? | Role value used when creating token on battle map. Available values: `friendly`, `hostile`, `neutral`. Default: `hostile` |
+| loadable | Bool? | Defines if entity can be loaded into initiative tracker and/or battle map. Default: false
 
 #### EntityDefintion.Collection
 
