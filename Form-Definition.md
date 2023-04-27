@@ -121,3 +121,17 @@ Defines _Form_ configuration for specific _Entity_ inside game system.
 | form | FormDefinition? | Form definition for `form` type
 | text | String? | Textual representation for `form` type. Stencil template supported
 
+#### FieldType
+* number - Integer field
+* decimal - Double precision field
+* toggle - On/Off Switch
+* reference - Entity reference. Value is stored as relative URL
+* text - Default text field
+* textArea - Multiline text area. Markdown supported.
+* picker - Option picker. Value can be mapped to specific _SystemType_.
+* multiPicker - Multiple options picker. Values can be mapped to specific _SystemType_.
+* tags - Tags field. Same functionality as multiPicker, but implemented as in-line tags. 
+* attributes - _Experimental_ key-value attribute container.
+* list - _Experimental_ field for array of custom text entries.
+* form - Embedded form field. 
+
