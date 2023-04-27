@@ -50,6 +50,9 @@ Example configuration:
 
 ```
 
+#### EntityDefintion
+
+
 `types.json`
 
 This configuration file define multiple data types (named key-value pairs) which can be used across the whole game system. Values can localised to multiple languages using a specific string format (see localisation section later in this document)
