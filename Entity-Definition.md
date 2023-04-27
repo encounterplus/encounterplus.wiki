@@ -1,5 +1,3 @@
-# Entity Definition
-
 Defines _Entity_ configuration inside game system. 
 
 ```json
