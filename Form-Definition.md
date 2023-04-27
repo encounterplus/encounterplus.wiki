@@ -1,5 +1,7 @@
 Defines _Form_ configuration for specific _Entity_ inside game system.
 
+### Example configuration
+
 ```json
 {
   "title": "Test",
@@ -73,6 +75,8 @@ Defines _Form_ configuration for specific _Entity_ inside game system.
   ]
 }
 ```
+
+## Attributes
 
 | attribute | type | description |
 | --- | --- | --- |
