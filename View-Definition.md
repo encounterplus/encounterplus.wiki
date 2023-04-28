@@ -162,7 +162,7 @@ Array of numbers which specify padding around edges. Can be configured in severa
 
 ### ViewType
 
-Array of numbers which specify padding around edges. Can be configured in several ways:
+Each view inside View Definition has a type. Some attributes are relevant only for specific view types.
 
 **Layouts**
 * `vStack` - Vertical layout.
