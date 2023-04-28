@@ -130,7 +130,7 @@ Defines _View_ configuration for specific _Entity_ inside game system.
 | footer | Bool? | Display footer text at bottom (source, and tags)
 | images | Bool? | Display all images related to the entity at bottom
 
-#### PaddingArray
+### PaddingArray
 
 Array of numbers which specify padding around edges. Can be configured in several ways:
 
@@ -139,3 +139,13 @@ Array of numbers which specify padding around edges. Can be configured in severa
 * 1 value `[All Edges]` - Same padding on all edges
 
 ### VewDefinition.View
+
+## Attributes
+
+| attribute | type | description |
+| --- | --- | --- |
+| title | String? | View title, visible depending on view `type` |
+| value | String? | Value, visible depending on view `type`. It supports Stencil Template, based on view `type` |
+| type | ViewType? | Base view type. See _ViewType_ bellow. Available values: `group`, `list`, `picker`. Default: `group` |
+| attribute | String? | _attributeKeyPath_ . |
+
