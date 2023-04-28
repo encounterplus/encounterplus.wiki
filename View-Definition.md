@@ -171,7 +171,7 @@ Array of numbers which specify padding around edges. Can be configured in severa
 * `flow`, - Horizontal flow layout.
 
 **Generators**
-* `list` - Vertical list. Subviews are automatically generated based on `attribute` and `view` configuration.
+* `list` - Subviews are automatically generated based on `attribute` property, where each view is using the same `view` configuration.
 
 **Views**
 * `label` - Simple text view. Fastest to render. Stencil template supported.
