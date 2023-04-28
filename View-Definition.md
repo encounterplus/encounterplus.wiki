@@ -145,7 +145,25 @@ Array of numbers which specify padding around edges. Can be configured in severa
 | attribute | type | description |
 | --- | --- | --- |
 | title | String? | View title, visible depending on view `type` |
-| value | String? | Value, visible depending on view `type`. It supports Stencil Template, based on view `type` |
-| type | ViewType? | Base view type. See _ViewType_ bellow. Available values: `group`, `list`, `picker`. Default: `group` |
-| attribute | String? | _attributeKeyPath_ . |
+| value | String? | Content value depending on view `type`. It supports Stencil Template, based on view `type` |
+| type | ViewType? | Base view type. See _ViewType_ bellow. Available values: `vStack`, `hStack`, `zStack`, `list`, `grid`, `flow`, `divider`, `spacer`, `text`, `label`, `image`. Default: `label` |
+| attribute | String? | _attributeKeyPath_ for `list` type. Must be array of objects. |
+| style | String? | Name of the text style from base theme |
+| link | String? | url triggered after view tap |
+| alignment | Alignment? | Frame alignment. Available values: `topLeading`, `top`, `topTrailing`, `leading`, `center`, `trailing`, `bottomLeading`, `bottom`, `bottomTrailing` |
+| spacing | Number? | Spacing between sub views |
+| padding | PaddingArray? | Padding for the content layout. See _PaddingArray_ bellow. |
+| bgColor | String? | Background color. Hex format |
+| borderColor | String? | Border color. Hex format |
+| borderWidth | Number? | Border width. |
+| imageResizeMode | ImageResizeMode? | Resize mode for `image` type. Available values: `stretch`, `aspectFit`, `aspectFill`, `tile`. Default: `stretch` |
+| divider | Bool? | Horizontal divider below `label` type |
+| width | Number? | Frame width. 0 = Maximum Width, -1 = Minimal Width |
+| height | Number? | Frame Height. 0 = Maximum Height, -1 = Minimal Height |
+| views | [View]? | Array of sub views |
+
+
+
+
+
 
