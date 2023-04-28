@@ -123,10 +123,10 @@ Defines _View_ configuration for specific _Entity_ inside game system.
 | --- | --- | --- |
 | title | String? | View title, not showing anywhere right now |
 | debug | Bool? | Enable/Disable view debugging (show view frames and data context in JSON) |
-| spacing | Number? | Default spacing between views in the root layout |
+| spacing | Number? | Default spacing between subviews in the root view |
 | padding | PaddingArray? | Padding for the root layout. See _PaddingArray_ bellow. |
-| views | [View]? | Child views managed by the root layout. See _ViewDefinition.View_ bellow. |
-| background | View? | Child view used as background. Can be complex layout or simple image. |
+| views | [View]? | Array of subviews managed by the root view. See _ViewDefinition.View_ bellow. |
+| background | View? | Background view. Can be complex layout or simple image. |
 | footer | Bool? | Display footer text at bottom (source, and tags)
 | images | Bool? | Display all images related to the entity at bottom
 
@@ -139,8 +139,6 @@ Array of numbers which specify padding around edges. Can be configured in severa
 * 1 value `[All Edges]` - Same padding on all edges
 
 ### VewDefinition.View
-
-## Attributes
 
 | attribute | type | description |
 | --- | --- | --- |
@@ -160,7 +158,29 @@ Array of numbers which specify padding around edges. Can be configured in severa
 | divider | Bool? | Horizontal divider below `label` type |
 | width | Number? | Frame width. 0 = Maximum Width, -1 = Minimal Width |
 | height | Number? | Frame Height. 0 = Maximum Height, -1 = Minimal Height |
-| views | [View]? | Array of sub views |
+| views | [View]? | Array of subviews managed by this view |
+
+### ViewType
+
+Array of numbers which specify padding around edges. Can be configured in several ways:
+
+**Layouts**
+* `vStack` - Vertical layout.
+* `hStack` - Horizontal layout.
+* `zStack` - Zaxis layout. 
+* `flow`, - Horizontal flow layout.
+
+**Generators**
+* `list` - Vertical list. Subviews are automatically generated based on `attribute` and `view` configuration.
+
+**Fillers**
+* `divider` - Horizontal or vertical line
+* `spacer` - Empty spacer
+
+**Views**
+* `label` - Simple text view. Fastest to render. Stencil template supported.
+* `text` - Text view. Markdown supported. Stencil template supported. 
+* `image` - Image view. 
 
 
 
