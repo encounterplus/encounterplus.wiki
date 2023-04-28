@@ -57,15 +57,6 @@
       "type": "divider",
     },
     {
-      "value": "Class",
-      "style": "section",
-      "padding": [6, 0, 6, 0]
-    },
-    {
-      "type": "text",
-      "value": "{{data.classDescription}}\n\n{% for feature in data.classFeatures %}**{{feature.name}}**\n{{feature.text}}\n\n{% endfor %} ",
-    },
-    {
       "value": "Weapons",
       "style": "section",
       "padding": [6, 0, 6, 0]
