@@ -57,18 +57,6 @@
       "type": "divider",
     },
     {
-      "value": "Weapons",
-      "style": "section",
-      "padding": [6, 0, 6, 0]
-    },
-    {
-      "type": "text",
-      "value": "{% for weapon in data.weapons %}▸**{{weapon.name}}** {{weapon.text}}\n{% endfor %}",
-    },
-    {
-      "type": "divider",
-    },
-    {
       "value": "Equipment",
       "style": "section",
       "padding": [6, 0, 6, 0]
