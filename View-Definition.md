@@ -173,14 +173,12 @@ Array of numbers which specify padding around edges. Can be configured in severa
 **Generators**
 * `list` - Vertical list. Subviews are automatically generated based on `attribute` and `view` configuration.
 
-**Fillers**
-* `divider` - Horizontal or vertical line
-* `spacer` - Empty spacer
-
 **Views**
 * `label` - Simple text view. Fastest to render. Stencil template supported.
-* `text` - Text view. Markdown supported. Stencil template supported. 
-* `image` - Image view. 
+* `text` - Text view. Markdown supported. Stencil template supported. Can be used in conjunction with `title` attribute.
+* `image` - Image view. Image source is defined in `value` attribute. Supports multiple resize modes `imageResizeMode`
+* `divider` - Horizontal or vertical line
+* `spacer` - Empty spacer
 
 
 
