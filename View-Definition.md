@@ -180,6 +180,28 @@ Array of numbers which specify padding around edges. Can be configured in severa
 * `divider` - Horizontal or vertical line
 * `spacer` - Empty spacer
 
+## Stencil Templates
+
+Text content inside text views can be modified by using Stencil templates. It's a powerful template system which can be used to format or transform entity data in specific way. More information about language syntax can be found at [Stencil Website](https://stencil.fuller.li/en/latest/)
+
+```markdown
+{% if data.perception %}
+### Perception
+{{data.perception|map: 'Proficiency'}} in Perception
+{% endif %}
+
+### Saving Throws
+{{data.fortitude|map: 'Proficiency'|suffix: ' in Fortitude'}}
+{{data.reflex|map: 'Proficiency'|suffix: ' in Reflex'}}
+{{data.will|map: 'Proficiency'|suffix: ' in Will'}}
+
+{% if data.skills%}
+### Skills
+{% for text in data.skills %}
+{{text}}{% endfor %}
+{% endif %}
+```
+
 
 
 
