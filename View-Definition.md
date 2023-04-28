@@ -1,3 +1,7 @@
+Defines _View_ configuration for specific _Entity_ inside game system.
+
+### Example configuration
+
 ```json
 {
   "debug": false,
@@ -112,3 +116,18 @@
   }
 }
 ```
+
+## Attributes
+
+| attribute | type | description |
+| --- | --- | --- |
+| title | String? | View title, not showing anywhere right now |
+| debug | Bool? | Enable/Disable view debugging (show view frames and data context in JSON) |
+| spacing | Number? | Default spacing for views in the root layout |
+| padding | [Number]? | Padding for the root layout. All edges separately: `[Top, Leading, Bottom, Trailing]`, one value for all: `[All Edges]`, or two values for sides: `[Top/Bottom, Leading/Trailing]` |
+| views | [View]? | Child views managed by the root layout. See _VewDefinition.View_ bellow. |
+| background | View? | Child view used as background. Can be complex layout or simple image. |
+| footer | Bool? | Display footer text at bottom (source, and tags)
+| images | Bool? | Display all images related to the entity at bottom
+
+### VewDefinition.View
